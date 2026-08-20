@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=east,lit=false": {
+      "model": "{{UNLIT}}",
+      "y": 90
+    },
+    "facing=east,lit=true": {
+      "model": "{{LIT}}",
+      "y": 90
+    },
+    "facing=north,lit=false": {
+      "model": "{{UNLIT}}"
+    },
+    "facing=north,lit=true": {
+      "model": "{{LIT}}"
+    },
+    "facing=south,lit=false": {
+      "model": "{{UNLIT}}",
+      "y": 180
+    },
+    "facing=south,lit=true": {
+      "model": "{{LIT}}",
+      "y": 180
+    },
+    "facing=west,lit=false": {
+      "model": "{{UNLIT}}",
+      "y": 270
+    },
+    "facing=west,lit=true": {
+      "model": "{{LIT}}",
+      "y": 270
+    }
+  }
+}
